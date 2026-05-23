@@ -1,0 +1,372 @@
+/* ЛЕТНИЙ ДИЗАЙН — ярко, весело, солнечно */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Comic Neue', 'Comic Neue', 'Poppins', sans-serif;
+    background: linear-gradient(145deg, #fff9e6 0%, #ffe6b3 100%);
+    color: #2d3e2b;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+/* Шапка */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #ffb347;
+    background: linear-gradient(90deg, #ffb347, #ffcc33);
+    color: white;
+    flex-wrap: wrap;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+main{
+    margin: 30px;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    background: white;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: #ffffff;
+    text-shadow: 1px 1px 0 #d99610;
+}
+
+.menu {
+    display: flex;
+    gap: 1.8rem;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 40px;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background: #ffdd77;
+    color: #d2691e;
+    transform: scale(1.05);
+}
+
+.menu a.active {
+    background: #ff7e05;
+    box-shadow: 0 0 0 3px #ffff99;
+}
+
+img{
+    margin-top: 30px;
+
+}
+
+img:hover{
+    transform: translateX(500px);
+    transition: all 1s linear;
+}
+
+/* Летний герой */
+.summer-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffeecc;
+    margin: 2rem;
+    border-radius: 70px;
+    padding: 2rem;
+    flex-wrap: wrap;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    border: 2px solid #ffcc80;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.sun-badge {
+    background: #ff8c42;
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 60px;
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.wave {
+    background: linear-gradient(135deg, #f6b93b, #ff7b00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.emoji-wave {
+    font-size: 2.5rem;
+}
+
+.summer-btn {
+    background: #f39c12;
+    color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 60px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 1rem;
+    transition: 0.2s;
+    box-shadow: 0 5px 0 #b45f06;
+}
+
+.summer-btn:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 0 #b45f06;
+}
+
+.summer-emoji-circle {
+    font-size: 4rem;
+    background: #ffdd99;
+    border-radius: 50%;
+    padding: 1.5rem;
+    display: inline-block;
+    border: 5px dotted #ffaa33;
+}
+
+/* Секция карточек */
+.summer-cards {
+    margin: 2rem;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #d35400;
+    margin-bottom: 2rem;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.summer-card {
+    background: #fff5e6;
+    border-radius: 50px;
+    padding: 1.5rem;
+    width: 220px;
+    box-shadow: 0 12px 20px #ffd9a5;
+    transition: all 0.2s;
+    border: 2px solid #ffe0a3;
+}
+
+.summer-card:hover {
+    transform: scale(1.03);
+    background: #ffffff;
+    border-color: #ffaa33;
+}
+
+.card-emoji {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Обо мне + хобби */
+.summer-about {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 2rem;
+    background: #ffe5b4;
+    border-radius: 60px;
+    padding: 2rem;
+}
+
+.about-me-box {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px #ffd58c;
+}
+
+.fun-fact {
+    background: #fdcb6e;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    border-radius: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.hobbies-summer {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 50px;
+}
+
+.summer-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.summer-list li {
+    margin: 0.7rem 0;
+    background: #fff1c1;
+    padding: 0.3rem 1rem;
+    border-radius: 40px;
+}
+
+/* Контакты */
+.summer-contacts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem;
+}
+
+.contact-item {
+    background: #ffbe76;
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    font-weight: bold;
+    color: #2d2b1f;
+}
+
+/* Стили для страницы портфолио */
+.portfolio-header {
+    text-align: center;
+    margin: 2rem 1rem;
+}
+
+.portfolio-header h1 {
+    font-size: 2.8rem;
+}
+
+.underline-sun {
+    border-bottom: 6px dotted #ffaa33;
+}
+
+.summer-projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem;
+}
+
+.project-summer {
+    background: #fffaf0;
+    border-radius: 48px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: 0.2s;
+    border: 2px solid #ffe0a3;
+}
+
+.project-summer:hover {
+    transform: translateY(-6px);
+    border-color: #ffaa33;
+    box-shadow: 0 20px 20px #ffe0b3;
+}
+
+.project-icon {
+    font-size: 3.5rem;
+    background: #ffecb3;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 2.8rem;
+}
+
+.project-summer-link {
+    display: inline-block;
+    background: #ffaa33;
+    padding: 0.5rem 1.2rem;
+    border-radius: 60px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-top: 0.6rem;
+    transition: 0.2s;
+}
+
+.project-summer-link:hover {
+    background: #ff8000;
+}
+
+.summer-sticker {
+    background: #fff0c0;
+    text-align: center;
+    margin: 2rem;
+    padding: 1rem;
+    border-radius: 60px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: 2px dashed #ffaa33;
+}
+
+/* Подвал */
+footer {
+    text-align: center;
+    background: #ffb347;
+    color: white;
+    padding: 1rem;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+/* Адаптация под телефон */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .summer-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .summer-about {
+        flex-direction: column;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .summer-projects {
+        margin: 1rem;
+    }
+}
+
+.link-header{
+    color: #2d3e2b;
+}
+
+a{
+    color: #ff8c42;
+}
